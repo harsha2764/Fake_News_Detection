@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Dataset is auto-downloaded by train_model.py (check its licence before redistributing)
+data/news.csv
+data/demo_news.csv

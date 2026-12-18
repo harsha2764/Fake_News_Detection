@@ -1,0 +1,104 @@
+{
+  "trained_at": "2026-12-18T07:02:53",
+  "model_name": "Passive Aggressive Classifier",
+  "dataset_name": "Fake or Real News (public dataset, ~6.3k articles, title/text/label)",
+  "dataset_is_demo": false,
+  "dataset_url": "https://raw.githubusercontent.com/lutzhamel/fake-news/master/data/fake_or_real_news.csv",
+  "rows_raw": 6335,
+  "rows_after_cleaning": 6303,
+  "train_size": 5042,
+  "test_size": 1261,
+  "classes": [
+    "FAKE",
+    "REAL"
+  ],
+  "accuracy": 0.9524187153053132,
+  "precision": 0.9527785330191529,
+  "recall": 0.9524300052826202,
+  "f1": 0.9524100659692345,
+  "per_class": {
+    "FAKE": {
+      "precision": 0.9398148148148148,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9530516431924883,
+      "support": 630.0
+    },
+    "REAL": {
+      "precision": 0.965742251223491,
+      "recall": 0.9381933438985737,
+      "f1-score": 0.9517684887459807,
+      "support": 631.0
+    },
+    "accuracy": 0.9524187153053132,
+    "macro avg": {
+      "precision": 0.9527785330191529,
+      "recall": 0.9524300052826202,
+      "f1-score": 0.9524100659692345,
+      "support": 1261.0
+    },
+    "weighted avg": {
+      "precision": 0.9527888135252625,
+      "recall": 0.9524187153053132,
+      "f1-score": 0.9524095571847593,
+      "support": 1261.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      609,
+      21
+    ],
+    [
+      39,
+      592
+    ]
+  ],
+  "cv_results": {
+    "Logistic Regression": {
+      "mean_f1_macro": 0.9359312112930294,
+      "std": 0.006158771510338243
+    },
+    "Passive Aggressive Classifier": {
+      "mean_f1_macro": 0.9478308497051847,
+      "std": 0.005293656512310492
+    }
+  },
+  "cv_folds": 5,
+  "top_features": {
+    "FAKE": [
+      "october",
+      "november",
+      "article",
+      "share",
+      "hillary",
+      "source",
+      "election",
+      "oct",
+      "via",
+      "snip",
+      "advertisement",
+      "however",
+      "photo",
+      "nov",
+      "print"
+    ],
+    "REAL": [
+      "said",
+      "gop",
+      "candidates",
+      "thats",
+      "debate",
+      "fox news",
+      "islamic state",
+      "republican",
+      "sanders",
+      "tuesday",
+      "fox",
+      "conservative",
+      "shooting",
+      "islamic",
+      "sen"
+    ]
+  },
+  "supports_probability": false
+}
